@@ -1,0 +1,5 @@
+-keep class com.musicapp.** { *; }
+-keep class androidx.room.** { *; }
+-keepattributes *Annotation*
+-keep class com.google.firebase.** { *; }
+-dontwarn com.google.firebase.**
